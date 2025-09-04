@@ -1,73 +1,37 @@
-# Welcome to your Lovable project
+⚡ AI-Powered Roman Urdu → English Translator
 
-## Project info
+A modern AI project that converts Roman Urdu → English in real time.
+Built with Flowise orchestration + Gemini LLM integration, designed to showcase how AI can bridge cultures and simplify communication.
 
-**URL**: https://lovable.dev/projects/f319d9c5-0a48-49f0-9d1e-78fa5aa97c48
+✨ Key Features
 
-## How can I edit this code?
+⚡ Instant Translation – Seamless real-time results
 
-There are several ways of editing your application.
+🤖 Context-Aware AI – Gemini LLM understands meaning, not just words
 
-**Use Lovable**
+🎨 Modern UI/UX – Gradient design, glassmorphism, and interactive animations
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f319d9c5-0a48-49f0-9d1e-78fa5aa97c48) and start prompting.
+🌍 Cultural Bridge – Breaking barriers through language technology
 
-Changes made via Lovable will be committed automatically to this repo.
+🛠️ Tech Stack
 
-**Use your preferred IDE**
+Frontend: React + TailwindCSS
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+AI Models: Gemini LLM
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Orchestration: Flowise
 
-Follow these steps:
+📖 Project Vision
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+This project isn’t just about translation — it’s about connecting cultures with AI.
+The focus is to demonstrate how LLMs + workflow tools like Flowise can be combined to create real-world, production-ready solutions.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+📬 Connect
 
-# Step 3: Install the necessary dependencies.
-npm i
+💼 Always open to collaborations in AI, Automation, and NLP projects.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+🌐 LinkedIn (https://www.linkedin.com/in/muzammil-baloch-0902612a5/)
 
-**Edit a file directly in GitHub**
+🛠️ Explore more projects on my GitHub.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/f319d9c5-0a48-49f0-9d1e-78fa5aa97c48) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+⚡ AI-Powered Translation • Built with Flowise + Gemini LLM 🚀
